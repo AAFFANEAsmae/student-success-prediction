@@ -18,3 +18,10 @@ academique des etudiants.
 - Pandas
 - Scikit-learn
 - Git et GitHub
+
+## Fonctionnalites prevues
+
+- Chargement et exploration des donnees.
+- Nettoyage et pretraitement des donnees.
+- Entrainement d'un modele de classification.
+- Prediction et evaluation du modele.

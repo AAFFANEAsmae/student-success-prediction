@@ -25,3 +25,6 @@ academique des etudiants.
 - Nettoyage et pretraitement des donnees.
 - Entrainement d'un modele de classification.
 - Prediction et evaluation du modele.
+
+## Modification par le developpeur B
+Ceci simule l'ajout d'un autre developpeur.
